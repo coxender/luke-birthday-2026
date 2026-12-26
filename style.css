@@ -1,0 +1,81 @@
+:root {
+  --bold-color: #e54b4b;
+  --back-color: #ffa987;
+  --white: #f7ebe8;
+  --grey: #787944;
+  --black: #1e1e24;
+}
+@font-face {
+  font-family: "ToonyComicDemo";
+  src: url("./src/Toony-Comic-Demo.otf") format("opentype");
+  src: url("./src/Toony-Comic-Demo.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap; /* Prevents invisible text while loading */
+}
+body {
+  background-color: var(--back-color);
+  text-align: center;
+  font-family: ToonyComicDemo, sans-serif;
+}
+
+a {
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+ol {
+  text-align: justify;
+  padding: 4% 10%;
+}
+
+.spacer {
+  background-image: url("./src/anniversary.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 50px;
+  width: 100%; /* Or a specific pixel width, e.g., 200px */
+  margin: 256px 0;
+}
+.heading {
+}
+.title {
+  font-size: 72pt;
+  color: var(--bold-color);
+  -webkit-text-stroke: 4px var(--white);
+  paint-order: stroke fill;
+}
+.subtitle {
+  font-size: 16pt;
+  color: var(--white);
+  letter-spacing: 2px;
+  -webkit-text-stroke: 4px var(--bold-color);
+  paint-order: stroke fill;
+}
+
+.header {
+  margin-top: 16px;
+  font-size: 48pt;
+  color: var(--bold-color);
+  -webkit-text-stroke: 4px var(--white);
+  paint-order: stroke fill;
+}
+
+.footer {
+  font-size: 12px;
+  color: var(--grey);
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  gap: 16px; /* Space between rows and columns */
+  margin-top: 32px;
+}
+
+.grid-item {
+  background-color: var(--bold-color);
+  border-radius: 5%;
+  padding: 40px 20px;
+  text-align: center;
+}
